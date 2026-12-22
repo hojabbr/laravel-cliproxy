@@ -24,7 +24,7 @@ vendor serves a model is decided in your gateway, not here.
 
 - PHP 8.3 or newer, Laravel 12 or 13, laravel/ai 1.x
 - A running CLIProxyAPI (see [Running a gateway](#running-a-gateway)). Supported and tested:
-  v7.3.x and v8.0.x.
+  v7.3.x, v8.0.x and v8.1.x.
 
 ## Install
 
