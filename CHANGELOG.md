@@ -3,6 +3,12 @@
 Semantic Versioning. Below `1.0.0` a breaking change lands in a new minor, so pin with `^0.1` and read
 this file before moving between minors.
 
+## Unreleased
+
+### Changed
+
+- Supported and tested against CLIProxyAPI v8.1.x; both deploy examples start from v8.1.35.
+
 ## 0.1.1 - 2026-11-13
 
 ### Changed

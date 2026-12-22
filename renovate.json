@@ -3,5 +3,8 @@
   "dependencyDashboard": false,
   "extends": [
     "config:recommended"
-  ]
+  ],
+  "kubernetes": {
+    "managerFilePatterns": ["/^docs/deploy/kubernetes\\.yaml$/"]
+  }
 }
